@@ -1,67 +1,60 @@
-# Shoaib Latif
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Hey+I'm+Shoaib+Latif;Software+QA+%2F+SDET;Lahore%2C+Pakistan+%7C+Building+LEO" alt="Typing SVG" />
+</div>
 
-**SDET at RHK Properties · Playwright · Selenium · Appium · CI / E2E · Dubai, UAE**
+<div align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="coding gif"/>
+</div>
 
-I build and maintain test infrastructure for web and mobile apps, and ship the work back to the open-source ecosystem whenever I can. 18+ merged PRs in 2026 plus a merged PR and four commits in `NousResearch/hermes-agent`'s `main` — including **keychain**, my macOS-Keychain secret-source plugin, merged into their plugin catalogue after the Nov 2026 plugin hackathon.
+<br/>
 
----
+```bash
+$ whoami
+> Software QA / SDET @ RHK Properties — 5+ years, manual + automation
+> Building test infrastructure for web & mobile, leading a six-person QA team
+> Currently building LEO — an open-source personal AI agent you run on your own machine
+> Open to senior QA / SDET roles
+```
 
-## Selected OSS contributions (2026)
+## 🚀 Currently Building
 
-| Repo | PR | What I shipped |
-|---|---|---|
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | [#153690](https://github.com/NousResearch/hermes-agent/pull/153690) | plugin catalogue: **keychain** — macOS Keychain as a Hermes secret source ([repo](https://github.com/shoaibyazdani/hermes-keychain), v0.1.1) |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | [commit](https://github.com/NousResearch/hermes-agent/commit/0151c2f613c73a76a42b2b457f184f4c1ec6f642) | fix(telegram): retry webhook bootstrap on a transient Bot API failure |
-| [vitest-dev/vitest](https://github.com/vitest-dev/vitest) | [#10903](https://github.com/vitest-dev/vitest/pull/10903) | docs: `userEvent.keyboard` special-keys list |
-| [sidereal-io/sidereal](https://github.com/sidereal-io/sidereal) | [#427](https://github.com/sidereal-io/sidereal/pull/427) | fix: e2e Playwright skeleton + CI gate (designed, reviewed, merged) |
-| [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) | [#6338](https://github.com/LearningCircuit/local-deep-research/pull/6338) | test: real-browser mXSS coverage across Chromium / WebKit / Firefox |
-| [snapotter-hq/SnapOtter](https://github.com/snapotter-hq/SnapOtter) | [#2475](https://github.com/snapotter-hq/SnapOtter/pull/2475) | ci: regenerate darwin visual baselines on macOS |
-| [prettier/prettier](https://github.com/prettier/prettier) | (2 PRs) | link + ternary formatting |
-| [Pikselkroken/pixlstash](https://github.com/Pikselkroken/pixlstash) | merged | fix: warn on dependency without download URL |
-| [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) | merged | fix: contextual ValueError on HF JSON decode failures |
-| [martinhrvn/hive-pal](https://github.com/martinhrvn/hive-pal) | merged | migrate component tests to Playwright stories model |
-| [neuron-workspace/Neuron](https://github.com/neuron-workspace/Neuron) | merged | test: e2e persistence across close/reopen |
-| [EastSun5566/hackdesk](https://github.com/EastSun5566/hackdesk) | merged | ci: macOS lifecycle spec + packaged startup |
-| [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) | [#5049](https://github.com/hashgraph-online/hol-guard/pull/5049) | draft: scoped package label regression test |
+**[LEO](https://github.com/shoaibyazdani/leo-agent)** — an open-source personal AI agent you run on your own machine. It remembers, works across Telegram/WhatsApp/desktop, and asks before anything irreversible.
 
-Full list of 28 PRs opened in 2026 → see [Pull requests tab](https://github.com/shoaibyazdani?tab=open-source-contributions).
+[Download LEO](https://shoaibyazdani.com/leo-agent/) · [Source code](https://github.com/shoaibyazdani/leo-agent)
 
----
+## 👾 This monster eats my progress
 
-## Shipped projects
+<div align="center">
+  <img src="https://raw.githubusercontent.com/shoaibyazdani/shoaibyazdani/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+</div>
 
-- **[hermes-keychain](https://github.com/shoaibyazdani/hermes-keychain)** — macOS Keychain as a first-class Hermes secret source. A `SecretSource` plugin (`secrets.keychain`) so provider keys resolve from the OS keystore at startup instead of a plaintext `.env`; operator-only migration with verified readback, `.env` removal through core, append-only fetch audit. Merged into the Hermes plugin catalogue ([#153690](https://github.com/NousResearch/hermes-agent/pull/153690), v0.1.1) — 15 tests, `hermes plugins validate` clean.
 
----
+## 🌐 Socials
 
-## Stack
+<div align="center">
 
-- **Test frameworks** — Playwright (multi-browser, visual, component, API), Selenium, Appium, Vitest, Jest
-- **Languages** — TypeScript, JavaScript, Python
-- **CI** — GitHub Actions (macOS lifecycle specs, darwin runners), Azure Pipelines
-- **What I care about** — flaky-test triage, regression coverage, browser-automation ergonomics, CI on real macOS
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shoaib-latif/)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/shoaibyazdani/)
+[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/shoaibyazdani)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/shoaibyazdani)
 
----
+</div>
 
-## How I work
+## 💻 Tech Stack
 
-I prefer to land every fix with a **regression test or a CI guard** — never just a code change. AI assistance is part of my daily workflow; I disclose it in PR bodies and stick to maintainer-agreed plans. If I open a PR, the test usually fails for the right reason before the fix.
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Appium](https://img.shields.io/badge/Appium-662D91?style=for-the-badge&logo=appium&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![TestRail](https://img.shields.io/badge/TestRail-65C179?style=for-the-badge&logo=testrail&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white) ![Zendesk](https://img.shields.io/badge/Zendesk-03363D?style=for-the-badge&logo=zendesk&logoColor=white) ![monday.com](https://img.shields.io/badge/monday.com-FF3D57?style=for-the-badge&logo=mondaydotcom&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
----
 
-## Currently shipping
+## 📊 GitHub Stats
 
-- `hashgraph-online/hol-guard#4809` — package review drops the npm scope
-- `hashgraph-online/hol-guard#5049` (Draft) — scoped-package regression test
-- `gravity-ui/graph#398` — extract Playwright page objects into `@gravity-ui/graph-playwright`
-- `0xBakeer/TandemLLM#7` — `activity.spec.ts` long-task budget (50 ms) on GB10
-- `vitest-dev/vitest#11743` — fix: batch console logs per macrotask (open, CI green)
-- `NousResearch/hermes-agent#151948` — runtime footer token-usage + `/usage` modes
+<div align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=shoaibyazdani&theme=dark&hide_border=true&include_all_commits=false&count_private=false" /><br/>
+  <img src="https://streak-stats.demolab.com/?user=shoaibyazdani&theme=dark&hide_border=true" /><br/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=shoaibyazdani&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact" />
+</div>
 
----
+### ✍️ Random Dev Quote
 
-## Contact
-
-- LinkedIn — [shoaib-latif](https://www.linkedin.com/in/shoaib-latif/)
-- Email — shoaibyazdani7@gmail.com
-- Open to: senior SDET / test-architect / staff-quality roles · remote · Dubai-based
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+</div>
