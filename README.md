@@ -25,7 +25,11 @@ $ whoami
 ## 👾 This monster eats my progress
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shoaibyazdani/shoaibyazdani/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shoaibyazdani/shoaibyazdani/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shoaibyazdani/shoaibyazdani/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/shoaibyazdani/shoaibyazdani/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+  </picture>
 </div>
 
 
